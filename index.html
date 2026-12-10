@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#121212">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Cookbook">
+  <title>The Big Book of Cooking</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/book-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/book-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top-bar">
+      <div class="app-title">The Big Book <span>of Cooking</span></div>
+    </header>
+
+    <nav class="view-toggle" id="viewToggle">
+      <button class="vt-btn" data-view="plan" onclick="switchView('plan')">This week</button>
+      <button class="vt-btn" data-view="shop" onclick="switchView('shop')">Shop <span class="vt-count" id="shopCount"></span></button>
+      <button class="vt-btn" data-view="recipes" onclick="switchView('recipes')">Recipes</button>
+    </nav>
+
+    <!-- THIS WEEK: pick recipes and how many batches -->
+    <main class="view" id="view-plan">
+      <div class="plan-summary" id="planSummary"></div>
+      <div id="planList"></div>
+      <button class="ghost-btn" onclick="newWeek()">Start a new week</button>
+    </main>
+
+    <!-- SHOP: generated grocery list -->
+    <main class="view" id="view-shop">
+      <form class="add-row" onsubmit="addCustomItem(event)">
+        <input id="customItem" type="text" placeholder="Add an item (toilet paper, coffee…)" autocomplete="off">
+        <button type="submit" class="accent-btn" aria-label="Add item">Add</button>
+      </form>
+      <div id="shopList"></div>
+    </main>
+
+    <!-- RECIPES: browse + detail -->
+    <main class="view" id="view-recipes">
+      <div id="recipeList"></div>
+    </main>
+    <main class="view" id="view-recipe">
+      <div id="recipeDetail"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="recipes.js"></script>
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+    }
+  </script>
+</body>
+</html>

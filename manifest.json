@@ -1,0 +1,15 @@
+{
+  "name": "The Big Book of Cooking",
+  "short_name": "Cookbook",
+  "description": "Weekly meal plan, grocery list and gluten-free cut cookbook",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/book-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/book-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
