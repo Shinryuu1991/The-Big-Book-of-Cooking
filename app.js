@@ -47,7 +47,7 @@ const byId = id => RECIPES.find(r => r.id === id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 function servesOf(r) {
-  const m = r.portions.match(/(\d+)\s*(portions|breakfasts)/);
+  const m = r.portions.match(/(\d+)\s*(portions|breakfasts|snacks?)/);
   return m ? parseInt(m[1], 10) : 0;
 }
 
@@ -126,7 +126,7 @@ function renderPlan() {
         </div>`;
     }).join('');
   };
-  document.getElementById('planList').innerHTML = group('Breakfasts', 'breakfast') + group('Lunches and dinners', 'main');
+  document.getElementById('planList').innerHTML = group('Breakfasts', 'breakfast') + group('Lunches and dinners', 'main') + group('Snacks', 'snack');
 }
 
 function setBatches(id, n) {
@@ -251,7 +251,8 @@ function renderRecipes() {
   };
   document.getElementById('recipeList').innerHTML =
     `<div class="section-label">Breakfasts</div>` + RECIPES.filter(r => r.category === 'breakfast').map(row).join('')
-    + `<div class="section-label">Lunches and dinners</div>` + RECIPES.filter(r => r.category === 'main').map(row).join('');
+    + `<div class="section-label">Lunches and dinners</div>` + RECIPES.filter(r => r.category === 'main').map(row).join('')
+    + `<div class="section-label">Snacks</div>` + RECIPES.filter(r => r.category === 'snack').map(row).join('');
 }
 
 function openRecipe(id) {
