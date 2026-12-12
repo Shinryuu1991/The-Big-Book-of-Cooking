@@ -33,7 +33,7 @@ const RECIPES = [
       'Whisk in the yoghurt, chia, vanilla and cinnamon.',
       'Divide between four ~500 ml jars and top each with 100 g frozen berries.',
       'Lid on, fridge at least 4 hours. Stir once after the first hour if you can.',
-      'In the morning: grab a jar, slice a banana on top, eat.',
+      'In the morning: grab a jar, slice a banana on top, add 15 g nuts for the full 660 kcal. Eat.',
     ],
     tips: [
       'Fridge 4 days. Doesn’t freeze well.',
@@ -55,7 +55,7 @@ const RECIPES = [
       { item: 'Light tasty cheese, grated', qty: 60, unit: 'g', aisle: 'dairy' },
       { item: 'Smoked paprika', qty: 0.5, unit: 'tsp', aisle: 'spices', pantry: true },
       { item: 'Spray oil', qty: 0, unit: '', aisle: 'oils', pantry: true },
-      { item: 'Potatoes', qty: 600, unit: 'g', aisle: 'produce', serve: true, note: 'for 4 × 150 g hash' },
+      { item: 'Potatoes', qty: 600, unit: 'g', aisle: 'produce', serve: true, note: 'for 4 × 150 g hash, 1.5 cm cubes' },
       { item: 'Greek yoghurt, plain', qty: 600, unit: 'g', aisle: 'dairy', serve: true },
       { item: 'Apples', qty: 4, unit: '', aisle: 'produce', serve: true },
     ],
@@ -66,10 +66,16 @@ const RECIPES = [
       'Sprinkle the cheese on top.',
       'Bake 22–25 minutes until puffed and set. They sink as they cool; that’s normal.',
       'Cool 5 minutes, run a knife around the edges, lift out.',
+      'Hash (while the muffins bake): cut 600 g potatoes into 1.5 cm cubes, skin on, and pat dry.',
+      'Hash: toss with spray oil, ½ tsp salt, pepper and ¼ tsp smoked paprika.',
+      'Hash: air fry 200°C for 15–18 min in a single layer, shaking every 5 min, until golden. Two batches if the basket is small.',
+      'Hash: cool and split into 4 containers (150 g raw potato each).',
+      'Mornings: reheat the hash in the air fryer at 200°C for 4–5 min, or 60–90 s in the microwave (softer).',
+      'To serve: 3 muffins and the hash on a plate, 150 g Greek yoghurt and an apple on the side.',
     ],
     tips: [
       'Fridge 4 days, freezer 2 months. Reheat 40–60 s in the microwave.',
-      'Hash: 150 g diced potato, sprayed and salted, air fry 200°C 15 min.',
+      'Hash keeps 4 days in the fridge; don’t freeze it. No air fryer: roast at 220°C fan for 25–30 min, turning once.',
       'Swap ham for cooked chicken, smoked salmon or leftover burrito chicken.',
     ],
   },
@@ -97,6 +103,7 @@ const RECIPES = [
       'Slice sausages into 2 cm coins. Add with the capsicum and onion; toss.',
       'Roast 20 more minutes until the potato is crisp and the sausage browned.',
       'Stir the spinach through while hot. Divide into 4 containers.',
+      'Each morning: reheat a container, fry 2 eggs, microwave 100 g egg whites in a mug 60–90 s. Eggs on the hash, fruit on the side.',
     ],
     tips: [
       'Fridge 4 days. Reheat 90 s in the microwave, or 6 min in the air fryer at 190°C.',
@@ -129,6 +136,7 @@ const RECIPES = [
       'Pan on medium-low, sprayed. ⅓ cup per pancake.',
       'About 2 minutes until bubbles show and edges set, flip, 1 minute. Whey burns fast: keep the heat down.',
       'Cool on a rack so they don’t go soggy, then pack 4 to a bag.',
+      'To serve: stack 4 warm pancakes, top with 100 g yoghurt, 100 g berries (microwave frozen ones 60 s for a warm compote) and 1 tbsp maple syrup.',
     ],
     tips: [
       'Fridge 3 days, freezer 2 months. Reheat from frozen in the toaster, or 60 s in the microwave.',
@@ -171,6 +179,7 @@ const RECIPES = [
       'Add the beans, then pour the tomatoes on top. Don’t stir.',
       'High pressure 10 minutes, natural release 10 minutes.',
       'Stir. If thin, Sauté 5 minutes lid off.',
+      'To serve: 200 g rice, chilli over it, 50 g yoghurt on top, sliced spring onion and a squeeze of lime.',
     ],
     tips: [
       'Fridge 4 days, freezer 3 months. Freeze flat in zip bags.',
@@ -210,6 +219,7 @@ const RECIPES = [
       'High pressure 10 minutes, natural release 10 minutes.',
       'Stir, season, Sauté 5 minutes lid off if it needs thickening.',
       'Cook pasta separately just before eating — GF pasta goes mushy stored in sauce.',
+      'To serve: toss your 90 g (dry) pasta with a portion of sauce, top with 15 g parmesan and torn basil.',
     ],
     tips: [
       'Fridge 4 days, freezer 3 months. Store sauce and pasta separately.',
@@ -245,6 +255,7 @@ const RECIPES = [
       'High pressure 6 minutes, quick release.',
       'Sauté again. Stir in coconut milk, capsicum and beans; simmer 4 minutes.',
       'Off the heat: fish sauce, sugar and lime. Taste and adjust.',
+      'To serve: 200 g jasmine rice, curry beside it, Thai basil or coriander and sliced chilli on top.',
     ],
     tips: [
       'Coconut milk goes in after pressure — it can split and trigger the burn warning.',
@@ -283,6 +294,7 @@ const RECIPES = [
       'High pressure 10 minutes, natural release 10 minutes.',
       'Lift the chicken out and shred with two forks.',
       'Sauté: chicken back in with beans and corn, simmer 3 minutes. Stir in lime.',
+      'To build a bowl: 200 g rice, shredded lettuce and diced tomato, a portion of chicken with some juices, then 50 g yoghurt, 30 g sliced avocado and coriander.',
     ],
     tips: [
       'Fridge 4 days, freezer 3 months. Freeze with some liquid so it doesn’t dry out.',
@@ -319,6 +331,7 @@ const RECIPES = [
       'Lift the pork out and shred. Skim the fat off the liquid, then Sauté 5–10 minutes until saucy.',
       'Stir the pork back through the sauce.',
       'Slaw: mix yoghurt, 1 tbsp vinegar, Dijon and salt; toss through the cabbage and carrot.',
+      'To serve: 180 g rice, a portion of pork with sauce spooned over, a cup of slaw on the side.',
     ],
     tips: [
       'Fridge 4 days, freezer 3 months. Freeze with some sauce so it doesn’t dry out.',
@@ -353,7 +366,7 @@ const RECIPES = [
       'Pan on high. Spray, add mince, brown hard 6–7 minutes. Crispy bits are the point.',
       'Pour in the sauce, toss 1 minute.',
       'Add coleslaw mix and half the spring onion; toss 2 minutes until just wilted.',
-      'Serve over rice with cucumber, spring onion and sesame seeds.',
+      'Serve over 200 g rice with cucumber, spring onion, sesame seeds and sriracha to taste.',
     ],
     tips: [
       'Fridge 3 days; keep rice and cucumber separate in the lunch box.',
@@ -522,6 +535,7 @@ const RECIPES = [
       'Air fry 200°C for 10–12 minutes, turning halfway. Two batches if needed.',
       'Meanwhile chop the salad (tomato, cucumber, red onion, olives, feta) and mix the sauce (yoghurt, 1 garlic clove, lemon, salt).',
       'Dress the salad with oil, lemon and oregano just before serving.',
+      'To serve: 150 g rice and 4 kofta per plate, salad alongside, yoghurt sauce over the kofta.',
     ],
     tips: [
       'Use single spices, not a kofta or Moroccan blend: those often contain ginger and sometimes wheat.',
@@ -604,6 +618,7 @@ const RECIPES = [
       'Air fry 200°C for 12–14 minutes, shaking halfway. Two batches if needed.',
       'Mix the dip (yoghurt, garlic, lemon, herbs, salt) into 4 small tubs.',
       'Cool the chicken and split into 4 containers.',
+      'To eat: a container of bites with a tub of dip, an apple and 20 g plain rice crackers.',
     ],
     tips: [
       'Fridge 4 days. Eat cold, or reheat 4 minutes at 180°C.',
